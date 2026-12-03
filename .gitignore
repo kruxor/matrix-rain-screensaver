@@ -1,0 +1,9 @@
+*.exe
+*.scr
+*.o
+*.ini
+/Preview.bmp
+/Kruxor preview.bmp
+/verification.txt
+/benchmark.txt
+/preview-integration.txt
